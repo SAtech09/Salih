@@ -1,1 +1,1 @@
-[![GitHub profile card](https://githubcard.com/SAtech09.svg?template=pro-brutalist)](https://githubcard.com/SAtech09/card?utm_source=github&utm_medium=readme&template=pro-brutalist)
+[![SAtech09's GitHubCard](https://githubcard.com/SAtech09.svg?d=mF5iIArkbF6l)](https://githubcard.com/SAtech09/card?utm_source=github&utm_medium=readme)
